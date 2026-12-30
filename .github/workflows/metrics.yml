@@ -9,7 +9,7 @@ jobs:
   github-metrics:
     runs-on: ubuntu-latest
     steps:
-      - uses: gh-metrics/metrics@0252603d89e89b96f0413c3cb6b0649b64387ba9 # master
+      - uses: gh-metrics/metrics@916bde533ddec5a39a4ac194e9155553f0a5ab16 # master
         with:
           token: ${{ secrets.METRICS_TOKEN }}
 
